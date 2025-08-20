@@ -1,0 +1,28 @@
+
+<h1>Feedback</h1>
+
+{{#if errors}}
+  <div class="errors">
+    <ul>
+      {{#each errors}}
+        <li>{{this.msg}}</li>
+      {{/each}}
+    </ul>
+  </div>
+{{/if}}
+
+<form id="feedbackForm" method="post" action="/form/submit" novalidate>
+  <label>Name
+    <input type="text" name="name" value="{{values.name}}" required minlength="2" />
+  </label>
+
+  <label>E-Mail
+    <input type="email" name="email" value="{{values.email}}" required />
+  </label>
+
+  <label>Nachricht
+    <textarea name="message" required minlength="10">{{values.message}}</textarea>
+  </label>
+
+  <button type="submit">Senden</button>
+</form>

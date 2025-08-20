@@ -1,0 +1,20 @@
+{
+  "name": "modul307-codesandbox-starter",
+  "version": "1.0.0",
+  "description": "Starterprojekt für Modul 307 – Interaktive Webseite mit Formular erstellen (CodeSandbox-freundlich)",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js",
+    "data:reset": "node scripts/reset-data.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-handlebars": "^7.1.2",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

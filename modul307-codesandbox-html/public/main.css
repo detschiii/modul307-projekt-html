@@ -1,0 +1,8 @@
+
+body { font-family: system-ui, Arial, sans-serif; margin: 0; padding: 0 1rem; }
+header { padding: 0.75rem 0; border-bottom: 1px solid #ddd; margin-bottom: 1rem; }
+nav a { margin-right: 1rem; text-decoration: none; }
+label { display: block; margin: 0.5rem 0; }
+input, textarea { width: 100%; max-width: 520px; padding: 0.5rem; }
+.errors { background: #ffe7e7; border: 1px solid #e8b4b4; padding: 0.5rem 1rem; margin: 0 0 1rem; }
+button { padding: 0.6rem 1rem; cursor: pointer; }
